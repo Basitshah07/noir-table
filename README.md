@@ -6,6 +6,22 @@ professional online presence looks like. Frontend only; all business data
 
 Stack: Next.js (App Router) + TypeScript + Tailwind CSS + Lucide icons.
 
+## Screenshots
+
+Real screens from the running site (live: https://noir-table-six.vercel.app):
+
+![Home](docs/screenshots/home.svg)
+
+*Homepage.*
+
+![Menu](docs/screenshots/menu.svg)
+
+*Filterable menu.*
+
+![Reservation](docs/screenshots/reservation.svg)
+
+*Reservation form (demo-only, clearly labelled).*
+
 ## Run locally
 
 ```bash
